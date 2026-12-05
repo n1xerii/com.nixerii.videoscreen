@@ -5,7 +5,7 @@
 https://store.kde.org/p/2363278  
 
 > [!NOTE]
-> **🔷 - FEATURES**
+> **🔷 FEATURES**
 > - Single video.
 > - Folder support.
 > - Random order for folders.
@@ -17,7 +17,7 @@ https://store.kde.org/p/2363278
 > - Rounded corners.
 > - Fill modes.
 > - Desktop seekbar support.
-> **📔 - PLANNED FEATURES**
+> **📔 PLANNED FEATURES**
 > - /
 
 
