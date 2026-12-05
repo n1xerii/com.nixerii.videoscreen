@@ -16,7 +16,7 @@ https://store.kde.org/p/2363278
 > - Frameless and opacity settings.
 > - Rounded corners.
 > - Fill modes.
-> - Desktop seekbar support.
+> - Desktop seekbar support.  
 > **📔 - PLANNED FEATURES**
 > - /
 
