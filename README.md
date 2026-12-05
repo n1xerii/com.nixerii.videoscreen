@@ -17,7 +17,6 @@ https://store.kde.org/p/2363278
 > - Rounded corners.
 > - Fill modes.
 > - Desktop seekbar support.
-  
 > **📔 - PLANNED FEATURES**
 > - /
 
